@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Rolling without slipping">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<path d="M80 181L365 48.10231742582539" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M80 181L365 181" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="4 4" />
+<text x="125" y="201" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">θ</text>
+<g transform="translate(222.5 114.5511587129127) rotate(-25)">
+<circle cx="0" cy="-27" r="27" fill="#eee" stroke="#181818" stroke-width="1.6"/>
+<circle cx="0" cy="-27" r="4" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<path d="M0 -27L0 0" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+</g>
+</svg>

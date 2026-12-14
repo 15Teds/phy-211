@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Circular motion · schematic">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<circle cx="219" cy="105" r="77" fill="none" stroke="#181818" stroke-width="1.6"/>
+<circle cx="219" cy="105" r="4" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<path d="M219 105L296 105" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<circle cx="296" cy="105" r="6" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<path d="M296 98L296 35" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text x="310" y="53" text-anchor="start" fill="#151515" font-size="15" font-family="system-ui,sans-serif">v</text>
+<text x="258" y="92" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">1.8 m</text>
+</svg>

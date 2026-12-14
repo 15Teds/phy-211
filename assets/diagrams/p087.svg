@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Top view · mass distribution">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<circle cx="126" cy="106" r="74" fill="none" stroke="#181818" stroke-width="1.6"/>
+<path d="M56 106L196 106" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<circle cx="126" cy="106" r="16" fill="#eee" stroke="#181818" stroke-width="1.6"/>
+<circle cx="56" cy="106" r="7" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<circle cx="196" cy="106" r="7" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<text x="126" y="199" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">Arms out</text>
+<circle cx="354" cy="106" r="74" fill="none" stroke="#181818" stroke-width="1.6"/>
+<path d="M322 106L386 106" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<circle cx="354" cy="106" r="16" fill="#eee" stroke="#181818" stroke-width="1.6"/>
+<circle cx="322" cy="106" r="7" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<circle cx="386" cy="106" r="7" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<text x="354" y="199" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">Arms in</text>
+<path d="M215 105L263 105" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+</svg>

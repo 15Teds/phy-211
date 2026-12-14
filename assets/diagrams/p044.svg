@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Inclined plane">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<path d="M80 181L325.9512146747806 39" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M80 181L325.9512146747806 181" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="4 4" />
+<text x="125" y="201" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">30°</text>
+<g transform="translate(202.9756073373903 110) rotate(-30)">
+<path d="M-32 -34h64v34h-64Z" fill="#eee" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M32 -17L142 -17" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+</g>
+<circle cx="324.4512146747806" cy="36.401923788646684" r="14" fill="#eee" stroke="#181818" stroke-width="1.6"/>
+<circle cx="324.4512146747806" cy="36.401923788646684" r="4" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<path d="M338.4512146747806 36.401923788646684L338.4512146747806 126" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M310.4512146747806 126h56v42h-56Z" fill="#eee" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<text x="338.4512146747806" y="152" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">8 kg</text>
+</svg>

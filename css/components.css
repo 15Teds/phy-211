@@ -1,0 +1,355 @@
+button,
+.btn,
+input,
+summary {
+  font: inherit;
+  color: inherit;
+}
+button,
+.btn,
+input:not([type="radio"], [type="range"]),
+.picker summary {
+  min-height: var(--control);
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 9px;
+}
+button,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 570;
+  line-height: 1.35;
+}
+button:hover,
+.btn:hover,
+.tabs a:hover,
+.line:hover,
+.video:hover,
+.picker summary:hover {
+  background: #f5f5f5;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.primary,
+.tabs .on {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+.primary:hover,
+.tabs .on:hover {
+  background: #333;
+}
+input {
+  min-width: 0;
+  width: 100%;
+  accent-color: black;
+}
+input:not([type="radio"], [type="range"]) {
+  padding: 10px 14px;
+  line-height: 1.45;
+  font-size: 16px;
+}
+input::placeholder {
+  color: #727272;
+}
+input:focus-visible {
+  outline-offset: 1px;
+}
+.text-button,
+button.hint {
+  border: 0;
+  background: transparent;
+  padding: 6px 0;
+  min-height: 38px;
+}
+.text-button:hover,
+button.hint:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  background: none;
+}
+.tabs {
+  gap: 5px;
+  margin-bottom: 24px;
+}
+.tabs a {
+  font-size: 14px;
+  font-weight: 550;
+  padding: 10px 17px;
+  border-radius: 8px;
+  color: #505050;
+}
+.tabs a.on {
+  color: white;
+}
+details {
+  min-width: 0;
+}
+summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 1px;
+  font-size: 14px;
+  font-weight: 570;
+  line-height: 1.45;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.6px 1.6px 0;
+  transform: rotate(45deg) translate(-1px, -1px);
+  margin: 0 5px 0 auto;
+  flex: none;
+}
+details[open] > summary::after {
+  transform: rotate(225deg) translate(-1px, -1px);
+}
+summary small {
+  font-weight: 400;
+}
+.panel {
+  margin: 24px 0;
+}
+.panel summary {
+  padding: 17px 21px;
+  font-size: 16px;
+}
+.panel > div {
+  padding: 0 20px 10px;
+}
+.panel[open] > summary {
+  border-bottom: 1px solid var(--line);
+}
+.filters {
+  display: grid;
+  gap: 16px;
+  align-items: end;
+  margin: 26px 0 18px;
+  padding: 19px 20px 21px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.filters > * {
+  min-width: 0;
+}
+.field-label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  color: #484848;
+  font-weight: 570;
+}
+.picker details {
+  position: relative;
+}
+.picker summary {
+  padding: 11px 15px;
+  gap: 16px;
+  font-size: 15px;
+  font-weight: 450;
+}
+.picker summary span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.picker details[open] summary {
+  border-color: #181818;
+  box-shadow: 0 0 0 1px #181818;
+}
+.menu {
+  position: absolute;
+  z-index: 6;
+  top: calc(100% + 8px);
+  left: 0;
+  padding: 6px;
+  min-width: 100%;
+  width: max-content;
+  max-width: min(460px, calc(100vw - 32px));
+  max-height: min(365px, 46dvh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #d7d7d7;
+  box-shadow:
+    0 10px 32px #0001,
+    0 2px 8px #0001;
+  scroll-padding: 6px;
+}
+.menu label {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 18px;
+  padding: 11px 14px;
+  line-height: 1.45;
+  cursor: pointer;
+  font-size: 15px;
+  border-radius: 7px;
+  position: relative;
+}
+.menu label + label {
+  margin-top: 2px;
+}
+.menu label:hover {
+  background: #f6f6f6;
+}
+.menu label:has(:checked) {
+  background: #ededed;
+  font-weight: 560;
+}
+.menu label:has(:focus-visible) {
+  outline: 2px solid #282828;
+  outline-offset: -2px;
+}
+.menu label:after {
+  content: "✓";
+  visibility: hidden;
+  margin-left: auto;
+}
+.menu label:has(:checked):after {
+  visibility: visible;
+}
+.menu input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.line {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 22px;
+  min-height: 68px;
+}
+.line + .line,
+.video + .video {
+  border-top: 1px solid #e6e6e6;
+}
+.line strong {
+  font-size: 16px;
+  letter-spacing: -0.015em;
+  font-weight: 550;
+}
+.line small,
+.status {
+  font-variant-numeric: tabular-nums;
+}
+.line .num {
+  width: 24px;
+  font-size: 14px;
+}
+.line .finished {
+  border-radius: 50%;
+  background: var(--ink);
+  text-align: center;
+  line-height: 24px;
+  color: white;
+}
+.line:focus-visible,
+.video:focus-visible {
+  outline-offset: -3px;
+}
+.math {
+  background: #f6f6f6;
+  padding: 17px 22px;
+  font:
+    21px/1.65 Georgia,
+    serif;
+  border-radius: 10px;
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+progress {
+  display: block;
+  width: 108px;
+  height: 5px;
+  appearance: none;
+  background: #eee;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+progress::-webkit-progress-bar {
+  background: #eee;
+}
+progress::-webkit-progress-value {
+  background: #181818;
+}
+progress::-moz-progress-bar {
+  background: #181818;
+}
+@media (max-width: 620px) {
+  .filters {
+    gap: 14px 10px;
+    padding: 14px;
+    margin: 20px 0 14px;
+  }
+  .picker summary {
+    padding: 11px 12px;
+    gap: 7px;
+    font-size: 14px;
+  }
+  .field-label {
+    margin-bottom: 5px;
+  }
+  .line {
+    gap: 3px 10px;
+    padding: 14px;
+    grid-template-columns: 22px minmax(0, 1fr) 18px;
+  }
+  .line strong {
+    font-size: 15px;
+  }
+  .line .num,
+  .line .arrow {
+    grid-row: 1/3;
+  }
+  .line .arrow {
+    grid-column: 3;
+  }
+  .line small {
+    grid-column: 2;
+  }
+  .math {
+    font-size: 19px;
+    padding: 14px;
+  }
+  progress {
+    display: none;
+  }
+  .tabs {
+    gap: 2px;
+    justify-content: space-between;
+    margin-bottom: 17px;
+  }
+  .tabs a {
+    font-size: clamp(11px, 3.2vw, 14px);
+    padding: 12px 5px;
+  }
+  button,
+  .btn {
+    padding: 10px 12px;
+  }
+}

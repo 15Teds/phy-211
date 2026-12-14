@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Setup diagram">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<circle cx="149" cy="67" r="13" fill="white" stroke="#181818" stroke-width="1.6"/>
+<path d="M170 67L272 67" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text x="327" y="72" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">40 m/s</text>
+<circle cx="149" cy="150" r="13" fill="white" stroke="#181818" stroke-width="1.6"/>
+<path d="M130 150L28 150" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text x="225" y="155" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">55 m/s</text>
+<text x="149" y="40" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">Before</text>
+<text x="149" y="124" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">After</text>
+</svg>

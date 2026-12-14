@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Setup diagram">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<circle cx="220" cy="62" r="43" fill="#eee" stroke="#181818" stroke-width="1.6"/>
+<circle cx="220" cy="62" r="4" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<path d="M263 62L263 138" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M231 138h64v48h-64Z" fill="#eee" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<text x="263" y="167" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">2 kg</text>
+<text x="262" y="30" text-anchor="start" fill="#151515" font-size="15" font-family="system-ui,sans-serif">R = 0.25 m</text>
+</svg>

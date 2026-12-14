@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Distance from the center · schematic">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<circle cx="213" cy="104" r="38" fill="#eee" stroke="#181818" stroke-width="1.6"/>
+<circle cx="213" cy="104" r="4" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<circle cx="213" cy="104" r="89" fill="none" stroke="#181818" stroke-width="1.6"/>
+<path d="M213 104L302 104" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<circle cx="302" cy="104" r="6" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<text x="213" y="184" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">Earth</text>
+<text x="232" y="93" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">R</text>
+<path d="M302 98L302 33" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text x="314" y="45" text-anchor="start" fill="#151515" font-size="15" font-family="system-ui,sans-serif">v</text>
+<text x="327" y="110" text-anchor="start" fill="#151515" font-size="15" font-family="system-ui,sans-serif">h = 1,600 km</text>
+</svg>

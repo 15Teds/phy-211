@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Inclined plane">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<path d="M80 181L249.22901014837782 39" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M80 181L249.22901014837782 181" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="4 4" />
+<text x="125" y="201" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">40°</text>
+<g transform="translate(164.6145050741889 110) rotate(-40)">
+<path d="M-32 -34h64v34h-64Z" fill="#eee" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+</g>
+</svg>

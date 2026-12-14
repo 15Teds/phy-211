@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Setup diagram">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<path d="M40 38L40 138" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M40 90L45.40909090909091 80L50.81818181818182 100L56.22727272727273 80L61.63636363636364 100L67.04545454545455 80L72.45454545454545 100L77.86363636363637 80L83.27272727272728 100L88.68181818181819 80L94.0909090909091 100L99.5 80L104.9090909090909 100L110.31818181818181 80L115.72727272727273 100L121.13636363636364 80L126.54545454545455 100L131.95454545454544 80L137.36363636363637 100L142.77272727272725 80L148.1818181818182 100L153.5909090909091 80L159 90" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M159 66h57v48h-57Z" fill="#eee" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<text x="131" y="168" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">k = 200 N/m</text>
+<path d="M299 26L411 26" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M355 26L355 147" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="5 5" />
+<path d="M355 26L383 144" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<circle cx="383" cy="144" r="10" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<text x="355" y="187" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">ℓ = 1.0 m</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Setup diagram">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<path d="M150 45H330a60 60 0 0 1 0 120H150a60 60 0 0 1 0-120Z" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M200 45L278 45" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<circle cx="150" cy="45" r="4" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<text x="150" y="28" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">Start &amp; finish</text>
+<text x="240" y="111" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">400 m · 80 s</text>
+</svg>

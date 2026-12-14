@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Banked turn · cross section">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<path d="M80 181L365 77.26848323413233" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M80 181L365 181" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="4 4" />
+<text x="125" y="201" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">20°</text>
+<g transform="translate(222.5 129.13424161706615) rotate(-20)">
+<path d="M-32 -34h64v34h-64Z" fill="#eee" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+</g>
+<path d="M139 45L49 45" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text x="95" y="29" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">To center</text>
+<text x="397" y="196" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">r = 200 m</text>
+</svg>

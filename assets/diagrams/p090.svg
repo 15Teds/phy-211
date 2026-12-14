@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Setup diagram">
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+<path d="M0 0L7 3.5L0 7Z"/>
+</marker>
+</defs>
+<path d="M136 9L136 187" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<path d="M136 161h203v10h-203Z" fill="#eee" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<circle cx="136" cy="166" r="6" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<path d="M136 48.79789535450598L339 166" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" />
+<circle cx="136" cy="48.79789535450598" r="4" fill="#171717" stroke="#181818" stroke-width="1.6"/>
+<text x="86" y="171" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">Hinge</text>
+<text x="243" y="192" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">4 m</text>
+<text x="230" y="149" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">30°</text>
+<path d="M339 171L339 202" fill="none" stroke="#272727" stroke-width="1.8" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text x="352" y="197" text-anchor="start" fill="#151515" font-size="15" font-family="system-ui,sans-serif">20 kg</text>
+<text x="301" y="65" text-anchor="middle" fill="#151515" font-size="15" font-family="system-ui,sans-serif">Cable</text>
+</svg>
